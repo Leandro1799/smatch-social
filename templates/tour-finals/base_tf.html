@@ -1,0 +1,106 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#000;font-family:Poppins,Inter,sans-serif}
+.s{width:1080px;height:1350px;position:relative;overflow:hidden;background:radial-gradient(120% 80% at 50% 100%,#163024 0%,#0B1A13 45%,#07130E 100%);color:#EEF3EA;display:flex;flex-direction:column;align-items:center;padding:90px 80px 0}
+.glow{position:absolute;width:900px;height:900px;border-radius:50%;background:radial-gradient(circle,rgba(198,242,94,.18),transparent 65%);left:90px;bottom:-380px}
+.bar{position:absolute;top:0;left:0;right:0;height:10px;background:#C6F25E}
+.n{position:absolute;top:44px;right:60px;font-size:24px;font-weight:600;color:#8FA698;letter-spacing:3px}
+.brand{position:absolute;top:36px;left:60px;display:flex;align-items:center;gap:12px;font-weight:700;font-size:26px;letter-spacing:1px}
+.brand img{width:44px;height:44px}
+.k{font-size:24px;font-weight:600;letter-spacing:5px;color:#C6F25E;margin-top:40px;text-transform:uppercase}
+h1{font-size:76px;line-height:1.05;font-weight:700;text-align:center;margin-top:18px;letter-spacing:-1px}
+h1 em{font-style:normal;color:#C6F25E}
+p.sub{font-size:30px;color:#A9BDB2;text-align:center;margin-top:20px;line-height:1.35}
+.phone{position:relative;margin-top:50px;width:600px;border-radius:56px;padding:16px;background:#0e0e0e;box-shadow:0 0 0 3px #2a3a31,0 40px 90px rgba(0,0,0,.6),0 0 80px rgba(198,242,94,.15);z-index:2}
+.phone img{width:100%;display:block;border-radius:42px}
+.wide{margin-top:60px;width:940px;border-radius:28px;overflow:hidden;box-shadow:0 0 0 3px #2a3a31,0 30px 80px rgba(0,0,0,.6),0 0 80px rgba(198,242,94,.15);z-index:2}
+.wide img{width:100%;display:block}
+.arrow{position:absolute;bottom:70px;font-size:30px;font-weight:600;color:#C6F25E;letter-spacing:2px}
+.cta{display:inline-block;margin-top:50px;background:#C6F25E;color:#07130E;font-weight:700;font-size:40px;padding:26px 56px;border-radius:999px}
+.stores{margin-top:34px;font-size:28px;color:#A9BDB2;letter-spacing:2px}
+
+.list{margin-top:46px;width:920px;display:flex;flex-direction:column;gap:22px;z-index:2}
+.t{display:flex;align-items:center;gap:28px;background:#12261C;border:2px solid #1f3a2b;border-radius:28px;padding:26px 34px}
+.t .pos{font-size:56px;font-weight:700;color:#C6F25E;width:60px;text-align:center}
+.t .pl{display:flex;flex-direction:column;gap:6px}
+.t .pl div{font-size:34px;font-weight:600;display:flex;align-items:center;gap:14px}
+.cc{font-size:20px;font-weight:700;letter-spacing:1px;color:#07130E;background:#A9BDB2;border-radius:8px;padding:3px 9px}
+.cc.br{background:#C6F25E}
+.note{position:absolute;bottom:64px;font-size:22px;color:#6f8a7c;text-align:center;width:100%;left:0}
+.big{font-size:200px;font-weight:700;color:#C6F25E;line-height:1}
+
+.p3{perspective:2200px;z-index:3;margin-top:30px}
+.ph{position:relative;width:var(--w);aspect-ratio:738/1600;border-radius:calc(var(--w)*0.155);padding:calc(var(--w)*0.032);
+background:linear-gradient(135deg,#5b6168 0%,#1c1f22 18%,#0a0b0c 50%,#2a2e33 82%,#6b727a 100%);
+box-shadow:inset 0 0 0 2px rgba(255,255,255,.18),inset 0 0 0 calc(var(--w)*0.012) #050505,
+0 60px 120px rgba(0,0,0,.75),0 20px 40px rgba(0,0,0,.5),0 0 120px rgba(198,242,94,.22);
+transform:var(--t);transform-style:preserve-3d}
+.ph .scr{position:relative;width:100%;height:100%;border-radius:calc(var(--w)*0.125);overflow:hidden;background:#000}
+.ph .scr img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}.ph .scr{padding-top:calc(var(--w)*0.13);background:#0b1a13}
+.ph .scr:after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,255,255,.16) 0%,rgba(255,255,255,.04) 28%,transparent 45%);pointer-events:none}
+.ph .di{position:absolute;top:calc(var(--w)*0.06);left:50%;transform:translateX(-50%);width:28%;height:calc(var(--w)*0.075);background:#000;border-radius:999px;z-index:2}
+.ph .btn{position:absolute;width:5px;background:linear-gradient(90deg,#3a3f45,#8a9097,#3a3f45);border-radius:3px}
+.ph .b1{left:-5px;top:20%;height:7%}.ph .b2{left:-5px;top:30%;height:11%}.ph .b3{left:-5px;top:43%;height:11%}.ph .b4{right:-5px;top:28%;height:15%}
+.photo{position:absolute;inset:0;background-size:cover;z-index:0}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,19,14,.0) 0%,rgba(7,19,14,.0) 38%,rgba(7,19,14,.82) 62%,#07130E 80%);z-index:1}
+.bot{position:absolute;left:80px;right:80px;bottom:120px;z-index:3;text-align:left}
+.bot h1{text-align:left;font-size:92px}
+.bot p.sub{text-align:left}
+.tag{display:inline-block;background:#C6F25E;color:#07130E;font-weight:700;font-size:26px;letter-spacing:3px;padding:10px 20px;border-radius:10px}
+.row{display:flex;gap:24px;width:920px;margin-top:40px;z-index:2}
+.card{flex:1;background:#12261C;border:2px solid #1f3a2b;border-radius:28px;padding:34px 30px}
+.card .v{font-size:130px;font-weight:700;color:#C6F25E;line-height:1}
+.card .l{font-size:36px;color:#DAE5DA;margin-top:12px;line-height:1.3}
+.info{width:920px;margin-top:34px;background:#12261C;border:2px solid #1f3a2b;border-radius:28px;padding:34px 38px;z-index:2}
+.info .h{font-size:24px;font-weight:700;letter-spacing:4px;color:#C6F25E}
+.info .b{font-size:36px;line-height:1.4;color:#DAE5DA;margin-top:12px}
+.date{font-size:150px;font-weight:700;color:#C6F25E;line-height:1;margin-top:60px;letter-spacing:-3px;z-index:2}
+.date span{color:#EEF3EA;font-size:90px;vertical-align:middle;padding:0 18px}
+.src{position:absolute;bottom:40px;left:60px;font-size:20px;color:#6f8a7c;z-index:5}
+.court{position:absolute;left:50%;top:1010px;width:760px;height:1300px;margin-left:-380px;transform:perspective(1400px) rotateX(58deg);transform-origin:50% 0;border:6px solid rgba(198,242,94,.55);z-index:1;background:linear-gradient(180deg,rgba(198,242,94,.06),rgba(198,242,94,.0))}
+.court:before{content:"";position:absolute;left:-60px;right:-60px;top:50%;height:8px;margin-top:-4px;background:rgba(238,243,234,.75);box-shadow:0 0 30px rgba(198,242,94,.6)}
+.court:after{content:"";position:absolute;left:50%;top:0;bottom:0;width:4px;margin-left:-2px;background:rgba(198,242,94,.25)}
+.huge{font-size:420px;font-weight:800;color:#C6F25E;line-height:.85;letter-spacing:-18px;z-index:3;text-shadow:0 0 80px rgba(198,242,94,.35)}
+.dias{font-size:54px;font-weight:700;letter-spacing:14px;color:#EEF3EA;margin-top:6px;z-index:3}
+</style></head><body>
+
+<section class="s" id="s1"><div class="bar"></div><div class="glow" style="left:90px;bottom:-300px;width:900px;height:900px"></div>
+ <div class="brand"><img src="ball.png">SMATCH</div><div class="n">1/5</div>
+ <p class="k" style="margin-top:120px;z-index:3">ITF · World Tennis Beach Tour Finals</p>
+ <div class="huge" style="margin-top:60px">9</div><div class="dias">DIAS</div>
+ <h1 style="font-size:64px;margin-top:50px;z-index:3">A final mundial<br>do beach tennis<br><em>é em São Paulo.</em></h1>
+ <p class="sub" style="z-index:3">28/11 a 5/12 · Parque CERET</p>
+</section>
+
+<section class="s" id="s2"><div class="bar"></div><div class="glow"></div><div class="brand"><img src="ball.png">SMATCH</div><div class="n">2/5</div>
+ <p class="k" style="margin-top:110px">Tour Finals 2026</p>
+ <h1>Só entram<br><em>as 8 melhores duplas.</em></h1>
+ <div class="row"><div class="card"><div class="v">8</div><div class="l">duplas<br>masculinas</div></div><div class="card"><div class="v">8</div><div class="l">duplas<br>femininas</div></div></div>
+ <div class="info"><div class="h">COMO SE CLASSIFICA</div><div class="b">Não é o ranking mundial. Vale a Race do Tour Finals: a dupla soma pontos nos BT400, nos Sand Series e no Mundial, e contam os 10 melhores resultados dela na temporada. As 8 primeiras da Race jogam a final.</div></div>
+ <div class="src">Fonte: World Tennis (ITF)</div>
+</section>
+
+<section class="s" id="s3"><div class="bar"></div><div class="glow"></div><div class="brand"><img src="ball.png">SMATCH</div><div class="n">3/5</div>
+ <p class="k" style="margin-top:110px">Quando e onde</p>
+ <div class="date">28/11<span>→</span>5/12</div>
+ <div class="info" style="margin-top:70px"><div class="h">ONDE</div><div class="b">Parque CERET · Jardim Anália Franco<br>São Paulo (SP)</div></div>
+ <div class="info"><div class="h">PRÊMIOS</div><div class="b"><b style="color:#EEF3EA;font-size:56px">US$ 138 mil</b><br>Junto com o New Wave, no mesmo evento.</div></div>
+ <div class="src">Fonte: World Tennis (ITF)</div>
+</section>
+
+<section class="s" id="s4"><div class="bar"></div><div class="glow"></div><div class="brand"><img src="ball.png">SMATCH</div><div class="n">4/5</div>
+ <p class="k" style="margin-top:110px">Até lá</p>
+ <h1>O circuito<br><em>não para.</em></h1>
+ <div class="info" style="margin-top:60px"><div class="h">NESTE FIM DE SEMANA</div><div class="b"><b style="color:#EEF3EA;font-size:46px">BT200 Scarborough</b><br>Austrália · 20 a 22/11 · US$ 15 mil</div></div>
+ <div class="info"><div class="h">PRÓXIMA ETAPA NO BRASIL</div><div class="b"><b style="color:#EEF3EA;font-size:46px">BT50 Salvador</b><br>27 a 29/11 · US$ 4 mil</div></div>
+ <div class="src">Fonte: calendário World Tennis (ITF)</div>
+</section>
+
+<section class="s" id="s5"><div class="bar"></div><div class="glow"></div><div class="brand"><img src="ball.png">SMATCH</div><div class="n">5/5</div>
+ <p class="k" style="margin-top:100px">Acompanhe no Smatch</p>
+ <h1 style="font-size:70px">Toque na ⭐<br><em>e siga seus atletas.</em></h1>
+ <p class="sub">Ranking ITF, chaves e placares do circuito até a final.</p>
+ <div class="cta" style="font-size:30px;padding:18px 40px;margin-top:28px">Link na bio</div>
+ <div class="p3"><div class="ph" style="--w:360px;--t:rotateY(-14deg) rotateX(6deg) rotateZ(2deg)"><span class="btn b1"></span><span class="btn b2"></span><span class="btn b3"></span><span class="btn b4"></span><div class="scr"><img src="ranking-itf.png"></div><div class="di"></div></div></div>
+</section>
+</body></html>
