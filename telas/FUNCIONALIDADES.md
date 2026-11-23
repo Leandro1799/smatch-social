@@ -5,6 +5,12 @@ O que o app faz hoje, tela por tela, para uso do marketing. A fonte é o **códi
 planejado nem o que já foi dito em divulgação. As telas citadas estão na biblioteca ao lado
 ([README.md](README.md), pasta [`2026-11-13/`](2026-11-13/)).
 
+**Atualização de 23/11/2026.** As seções **Coringa** (6), **Day Use** (em 10), **Day Use (criar)**
+(em 11) e os **Cuidados na divulgação** (15) foram reescritos a partir do código do commit
+`ba4b0faf` (22/11/2026), com telas novas em 9:16 (1080×1920) na pasta [`2026-11-23/`](2026-11-23/). O resto do mapa
+continua como estava em 12/11/2026 e não foi relido. O resumo para anúncio dessas duas
+funcionalidades está em [BRIEFING-DAYUSE-JOGOS-2026-11-23.md](BRIEFING-DAYUSE-JOGOS-2026-11-23.md).
+
 ## Como ler
 
 Cada funcionalidade traz: onde fica, para que serve, o passo a passo com os nomes reais
@@ -276,19 +282,37 @@ Store Connect e no Google Play Console antes de ser divulgado.
 
 ## 6. Coringa
 
-### Coringa
-- **Onde fica:** aba **Coringa**, com três visões: **Jogos abertos** / **Jogadores** / **Árbitros**.
-- **Para que serve:** montar um jogo numa arena e achar quem complete, ou se oferecer para completar o jogo dos outros.
+### Jogos abertos (Coringa)
+- **Onde fica:** aba **Coringa** › **Jogos abertos** (`/coringa?visao=jogos`). A aba tem três visões: **Jogos abertos** / **Jogadores** / **Árbitros**.
+- **Para que serve:** montar um jogo numa arena e achar quem complete, ou entrar na vaga do jogo de outra pessoa.
+- **Como usar — abrir um jogo:**
+  1. Coringa › **Jogos abertos** › **Abrir um jogo**.
+  2. Em **Arena**, escolha o lugar: **Perto de mim** ou a cidade, o filtro **Favoritas** e **Buscar arena pelo nome**. A lista mostra as arenas e as favoritas daquele lugar.
+  3. Preencha **Dia**, **Hora de início**, **Duração** (60, 90 ou 120 min), **Formato** (**Duplas** ou **Simples**), **Total de jogadores**, **Quem pode jogar** (**Masculino**, **Feminino** ou **Misto**), **Categorias aceitas** e **Vagas abertas**. Opcionais: **Parceiros que já estão no jogo**, **Valor por pessoa** e **Observação**.
+  4. Arena que usa o Smatch: o botão é **Enviar para a arena confirmar**; o jogo fica **Aguardando a arena** e só aparece para os outros depois de confirmado. Arena que ainda não usa o Smatch: o botão é **Abrir o jogo**, o jogo abre na hora e o card avisa **Você reserva a quadra direto com a arena.**
+- **Como usar — entrar num jogo:**
+  1. Coringa › **Jogos abertos** › **Abertos**.
+  2. Filtre por **Categoria**, **Dia**, **Arena** e **Cidade** (**Limpar filtros** desfaz).
+  3. No card (dia, hora, arena, formato, categorias, valor por pessoa, quem já está e o selo **Falta 1**), toque em **Entrar na vaga**.
+  4. Tocar no card abre **Jogo aberto**, com **Quem está no jogo**, **Conversar**, **Sair do jogo** e, para quem abriu, **Cancelar jogo** e **Remover**.
+  5. **Meus jogos** mostra só o que ainda vai acontecer; o resto fica em **Ver jogos anteriores**. Depois do horário, quem foi e não achou quadra reservada toca em **Não tinha quadra**.
+- **Como usar — a arena:** sino ou painel › **Jogos abertos na sua arena** (`/arena/jogos`, tela **Jogos na minha arena**). Em **Aguardando sua resposta**, **Confirmar quadra** ou **Recusar** (com motivo: **Quadra não reservada**, **Horário ocupado**, **Arena fechada**, **Outro motivo**). Os confirmados ficam em **Confirmados**, com **Cancelar jogo**.
+- **Para quem:** jogador. A arena com cadastro aprovado confirma os jogos marcados nela. Não há nada específico para professor.
+- **Grátis ou pago:** grátis para o jogador e para a arena (a arena confirma jogos mesmo sem plano pago). O **Valor por pessoa** é só informativo: o pagamento e a reserva da quadra são direto com a arena.
+- **Status:** no ar desde 15/11/2026, no lugar da antiga "chamada de coringa". Desde 21/11/2026 dá para abrir jogo em arena que ainda não usa o Smatch (abre na hora, sem confirmação). Desde 22/11/2026: filtro de lugar ao abrir um jogo, filtros com o nome em cima e **Meus jogos** só com o que está em aberto. Regras: o jogo começa entre 3 horas e 14 dias à frente; de 2 a 8 jogadores (mais gente que a quadra, revezando); até 3 jogos abertos por pessoa e 5 abertos a cada 24 horas; a arena responde até 2 horas antes do jogo, senão o pedido expira (**A arena não respondeu a tempo**); só amigo do app pode ser marcado como parceiro; adulto e menor de idade não entram no mesmo jogo; sair ou cancelar a menos de 3 horas do jogo tira 5 pontos da **confiabilidade**.
+- **O que não faz:** não reserva nem paga a quadra; não manda push (os avisos de "entrou no seu jogo", "arena confirmou" e "jogo fechado" aparecem só no sino); não avisa seguidores da arena nem amigos de que um jogo foi aberto; não tem botão de compartilhar o jogo; o jogo só pode ser marcado em arena que está no mapa do app; a busca de arena fica dentro da cidade escolhida (ou a 30 km com **Perto de mim**).
+- **Telas:** [`coringa-jogos-abertos`](2026-11-23/coringa-jogos-abertos.png), [`coringa-jogos-abertos-topo`](2026-11-23/coringa-jogos-abertos-topo.png), [`coringa-criar-jogo`](2026-11-23/coringa-criar-jogo.png), [`coringa-entrar-no-jogo`](2026-11-23/coringa-entrar-no-jogo.png), [`coringa-confirmacao-arena`](2026-11-23/coringa-confirmacao-arena.png). [`coringa-chamadas`](2026-11-13/coringa-chamadas.png) mostra a versão antiga: **não usar**.
+
+### Coringa: jogadores disponíveis
+- **Onde fica:** aba **Coringa** › **Jogadores**, com **Disponíveis** / **Minha disponibilidade**.
+- **Para que serve:** achar quem topa completar um jogo, ou se oferecer para ser chamado.
 - **Como usar:**
-  1. **Para abrir um jogo:** **Jogos abertos** › **Abrir um jogo** › escolha a arena, dia, hora de início, duração, simples ou duplas, quem pode jogar, categorias aceitas e vagas abertas › **Enviar para a arena confirmar**.
-  2. **A arena confirma a quadra** em **Jogos na minha arena**. Só jogo confirmado aparece para os outros jogadores.
-  3. **Para entrar num jogo:** em **Jogos abertos**, filtre por categoria, arena, cidade e dia e toque em **Entrar na vaga**.
-  4. **Para convidar alguém:** **Jogadores** › **Disponíveis** › **Convidar**. Também há **Desafiar** e **WhatsApp**.
-  5. **Para se oferecer:** **Jogadores** › **Minha disponibilidade** › ligue **Habilitar como coringa**, marque dias, períodos, categorias e arenas › **Salvar disponibilidade**.
-- **Para quem:** jogador; a arena confirma os jogos.
-- **Grátis ou pago:** grátis. O **valor por pessoa** do jogo é só informativo: o pagamento é direto com a arena.
-- **Status:** no ar desde 15/11/2026, no lugar da antiga "chamada de coringa". O jogo começa entre 3 horas e 14 dias à frente; cabe mais gente que a quadra (até 8, revezando); cada pessoa mantém até 3 jogos abertos. Só arena com cadastro aprovado recebe jogos. Sair ou cancelar a menos de 3 horas do jogo tira pontos da **confiabilidade** do jogador.
-- **Telas:** [`coringa-disponiveis`](2026-11-13/coringa-disponiveis.png) (lista de jogadores; o topo da tela mudou). [`coringa-chamadas`](2026-11-13/coringa-chamadas.png) mostra a versão antiga: **não usar**. Faltam as telas de Jogos abertos.
+  1. **Para convidar alguém:** **Jogadores** › **Disponíveis** › **Convidar**. Também há **Desafiar** e **WhatsApp**.
+  2. **Para se oferecer:** **Jogadores** › **Minha disponibilidade** › ligue **Habilitar como coringa**, marque dias, períodos, categorias e arenas › **Salvar disponibilidade**.
+- **Para quem:** jogador.
+- **Grátis ou pago:** grátis.
+- **Status:** no ar. Não foi relido em 23/11/2026 (o PR de 22/11 só mudou o desenho dos filtros).
+- **Telas:** [`coringa-disponiveis`](2026-11-13/coringa-disponiveis.png) (o topo da tela mudou).
 
 ### Árbitros
 - **Onde fica:** para se cadastrar, primeiro acesso (papel **Árbitro**) ou Perfil › **Sou árbitro**. Para achar um, Coringa › **Árbitros**.
@@ -530,7 +554,7 @@ Store Connect e no Google Play Console antes de ser divulgado.
   5. Use os atalhos **Professores** e **Buscar vaga**, ou toque no cartão da arena.
 - **Para quem:** jogador.
 - **Grátis ou pago:** grátis.
-- **Status:** no ar. Só aparecem no diretório as arenas aprovadas e com plano ativo; em **Tudo**, a arena aparece mesmo sem Day Use, turma ou quadra publicados. A aba **Day use** também filtra pela cidade (desde 15/11/2026). No mapa aparecem também lugares cadastrados por jogadores ou achados no Google, sem perfil.
+- **Status:** no ar. Em **Tudo**, a arena aparece mesmo sem Day Use, turma ou quadra publicados. A aba **Day use** também filtra pela cidade (desde 15/11/2026) e, desde 22/11/2026, lista também as arenas sem plano, com o day use do fim de semana (ver **Day Use**, abaixo). Desde 21/11/2026 a aba Arenas lista também arenas que ainda não têm cadastro no Smatch, cada uma com página própria (`/lugar/…`); essa parte da lista não foi relida nesta atualização.
 - **Telas:** [`arenas-lista`](2026-11-13/arenas-lista.png), [`home-inicio`](2026-11-13/home-inicio.png); arena real: [`primeira-arena-busca-santos`](2026-11-16/primeira-arena-busca-santos.png), [`primeira-arena-day-use-santos`](2026-11-16/primeira-arena-day-use-santos.png)
 
 ### Perfil da arena e favoritar
@@ -547,17 +571,32 @@ Store Connect e no Google Play Console antes de ser divulgado.
 - **Telas:** [`arenas-perfil`](2026-11-13/arenas-perfil.png)
 
 ### Day Use
-- **Onde fica:** Arenas › **Day use**, ou a aba **Day use** no perfil da arena.
-- **Para que serve:** saber quando a arena abre para jogo livre e avisar que você vai.
+Desde 22/11/2026 existem **dois tipos** de day use na mesma aba (Arenas › **Day use**, `/arenas/explorar?tipo=dayuse`). Para o jogador eles aparecem um embaixo do outro.
+
+**1. Day Use da arena** (a arena assinante cadastra, com data, horário e valor)
+- **Onde fica:** Arenas › **Day use** (cards por data, no alto da lista), ou a aba **Day use** no perfil da arena. O detalhe abre em `/day-use/…`.
 - **Como usar:**
-  1. Abra o Day Use: data, horário, valor, atrações e descrição.
-  2. Em **Vou nessa! Em qual período?**, toque em **Manhã**, **Tarde** ou **Noite**.
-  3. Veja **N confirmados** e quem vai, por categoria.
+  1. Toque no card: data, horário, valor (**Cobrado na arena**, ou **Valor na arena** quando a arena não informou), atrações e descrição.
+  2. Em **Vou nessa! Em qual período?**, toque em **Manhã**, **Tarde** ou **Noite** (dá para tocar direto no card da lista).
+  3. Veja **N confirmados**, por categoria, gênero e período. A lista de nomes abre para quem confirmou (**Confirme presença para ver quem vai.**).
   4. **Cancelar presença** desfaz.
+- **Grátis ou pago:** grátis no app. O valor do Day Use é pago na arena.
+
+**2. Day use do fim de semana** (arenas que não cadastram day use pelo Smatch)
+- **Onde fica:** Arenas › **Day use**, bloco **Day use do fim de semana nas arenas**, abaixo dos day uses das arenas assinantes; e na página de cada arena (`/lugar/…`), bloco **Day use do fim de semana**.
+- **Para que serve:** dizer em que período você vai à arena no fim de semana e ver quantas pessoas vão.
+- **Como usar:**
+  1. Arenas › **Day use**; escolha a cidade ou **Perto de mim**.
+  2. Em cada arena aparecem **sexta à noite, sábado e domingo**, com os períodos **Manhã**, **Tarde** e **Noite** e o número de quem vai (por exemplo, "Manhã · 6").
+  3. Toque no período para marcar que você vai; tocar de novo desmarca.
+  4. Toque na arena para abrir a página dela: em **Quem vai** aparecem os nomes, só para quem também marcou (**Marque quando você vai para ver quem vai.**).
+- **Grátis ou pago:** grátis. **Preço e reserva são direto com a arena**; o app não mostra o valor desse day use.
+- **Regras:** vale para toda arena sem plano pago (as que ainda não têm cadastro no Smatch e as de cadastro grátis); a arena não precisa fazer nada para aparecer. A janela é sempre o fim de semana seguinte (no domingo, o resto do domingo e o fim de semana seguinte). Os períodos seguem o horário de funcionamento do Google (manhã 06:00–11:59, tarde 12:00–17:59, noite 18:00–23:59): período em que a arena está fechada não aparece. Precisa de conta com cadastro concluído; visitante vê os números e é levado a entrar. Cada pessoa marca um lugar por período: marcar o mesmo dia e período em outra arena muda a marca de arena.
+
 - **Para quem:** jogador.
-- **Grátis ou pago:** grátis no app. O valor do Day Use é **cobrado na arena**.
-- **Status:** no ar.
-- **Telas:** [`arenas-day-use`](2026-11-13/arenas-day-use.png), [`arenas-perfil`](2026-11-13/arenas-perfil.png)
+- **Status:** no ar (o do fim de semana, desde 22/11/2026).
+- **O que não faz:** não reserva vaga nem quadra, não cobra, não mostra preço no day use do fim de semana, não manda push nem aviso para quem segue a arena, não tem botão de compartilhar. A arena assinante **não** aparece no bloco do fim de semana (só com o day use que ela mesma cadastra). Marcar "eu vou" é só um aviso para os outros jogadores: a arena sem cadastro não recebe nada.
+- **Telas:** [`dayuse-lista`](2026-11-23/dayuse-lista.png), [`dayuse-lista-topo`](2026-11-23/dayuse-lista-topo.png), [`dayuse-detalhe-confirmados`](2026-11-23/dayuse-detalhe-confirmados.png), [`dayuse-fim-de-semana-quem-vai`](2026-11-23/dayuse-fim-de-semana-quem-vai.png); arena real: [`primeira-arena-day-use-confirmados-v2`](2026-11-16/primeira-arena-day-use-confirmados-v2.png)
 
 ### Aulas
 - **Onde fica:** perfil da arena › **Aulas**; Arenas › **Buscar vaga**; depois, menu do avatar › **Minhas aulas**.
@@ -608,7 +647,7 @@ Store Connect e no Google Play Console antes de ser divulgado.
   2. **Passo 2 de 2 · ativar**: escolha o plano.
   3. Aguarde a aprovação do Smatch.
 - **Para quem:** arena.
-- **Grátis ou pago:** o cadastro é grátis, mas a arena só aparece no diretório e só gera Day Use com um plano ativo.
+- **Grátis ou pago:** o cadastro é grátis. Sem plano, a arena não tem perfil próprio com fotos e preços e não cria Day Use; desde 22/11/2026 ela aparece na página do lugar (`/lugar/…`), no **Day use do fim de semana** e confirma os jogos abertos marcados nela.
 - **Status:** no ar. A aprovação é feita pela equipe do Smatch.
 - **Telas:** —
 
@@ -671,16 +710,17 @@ Store Connect e no Google Play Console antes de ser divulgado.
 - **Telas:** [`arenas-aluguel`](2026-11-13/arenas-aluguel.png), [`arenas-painel`](2026-11-13/arenas-painel.png)
 
 ### Day Use (criar)
-- **Onde fica:** painel › **Day use**, ou Arenas › **Day use** › **Novo Day Use**.
-- **Para que serve:** divulgar os dias de jogo livre.
+- **Onde fica:** painel › **Day use**, ou Arenas › **Day use** › **Novo Day Use** (o botão só aparece para arena com plano ativo; sem plano, aparece **Plano Arena**).
+- **Para que serve:** divulgar os dias de jogo livre e ver quantas pessoas vêm.
 - **Como usar:**
-  1. **Novo Day Use**: título, cidade, data, início, fim, valor, extras e descrição.
+  1. **Novo Day Use**: **Arena**, **Título**, **Cidade**, **Data**, **Início**, **Fim**, **Valor (R$)**, **Extras** e **Descrição** › **Salvar**.
   2. Ou preencha **Horário de Day Use** e **Valor padrão do Day Use** no perfil da arena: o app cria sozinho um Day Use por dia aberto, para os próximos 21 dias.
-  3. Acompanhe quantas pessoas confirmaram em cada período.
+  3. Acompanhe os confirmados no card e no detalhe: total, por categoria, por gênero e por período, com a lista de nomes. O lápis edita e a lixeira exclui.
 - **Para quem:** arena.
-- **Grátis ou pago:** incluído no Plano Arena (R$ 99,90 por mês) e no Gestão.
-- **Status:** no ar. O Day Use criado já sai publicado; não há rascunho.
-- **Telas:** [`arenas-day-use`](2026-11-13/arenas-day-use.png)
+- **Grátis ou pago:** incluído no Plano Arena (R$ 99,90 por mês) e no Gestão. **Arena sem plano** (sem cadastro ou com cadastro grátis) não cria day use, mas aparece sozinha no **Day use do fim de semana**, sem pagar e sem fazer nada; ela não escolhe data, horário nem valor e não recebe a lista de quem marcou.
+- **Status:** no ar. O Day Use criado já sai publicado; não há rascunho. Day use e aluguel de quadra convivem na mesma arena (desde 15/11/2026). O valor é opcional: sem valor, o card mostra **Valor na arena** (desde 17/11/2026).
+- **O que não faz:** não cobra o day use pelo app, não limita vagas, não avisa os seguidores da arena quando um day use é criado, não manda push. A arena assinante que não cadastrou day use não aparece no bloco do fim de semana.
+- **Telas:** [`dayuse-criar`](2026-11-23/dayuse-criar.png), [`dayuse-detalhe-confirmados`](2026-11-23/dayuse-detalhe-confirmados.png)
 
 ### Fechar a arena numa data
 - **Onde fica:** painel › **Fechar** ("Fechamentos e torneios").
@@ -805,7 +845,7 @@ O que parece pronto e não está, ou funciona de um jeito diferente do que o nom
 7. **Inscrição em torneio pelo app é só por Pix**, e o valor é único por torneio (não há preço por categoria).
 8. **Atleta que cancela a própria inscrição paga não recebe devolução automática.** A devolução automática vale quando o organizador cancela.
 9. **O selo "Verificado" não confere documento.** Ele é um benefício do Premium, ativado na hora.
-10. **O cadastro grátis da arena não a coloca no diretório.** A arena só aparece para os jogadores depois de aprovada e com plano ativo.
+10. **O cadastro grátis da arena não dá perfil próprio.** Perfil com fotos, preços, Day Use com data e valor, aulas e aluguel pedem plano. Sem plano, a arena aparece na página simples do lugar, no day use do fim de semana e confirma jogos abertos.
 11. **Desafio, Super 8, Ranking de duplas fixas e Copa por Equipes não pontuam** no ranking local. Só o formato Torneio e o histórico importado da LetzPlay.
 12. **O teste grátis de 7 dias do Premium vale só na web**, uma vez por CPF. No app das lojas ele não existe.
 13. **Vídeos abrem no YouTube.** Não há player dentro do app, e só entram jogos transmitidos pelos canais PlayBT e Arena Ace.
@@ -813,6 +853,18 @@ O que parece pronto e não está, ou funciona de um jeito diferente do que o nom
 15. **A chave do mata-mata não tem disputa de terceiro lugar, cabeças de chave nem quadra por jogo.** Super 8 e Copa têm quadra e terceiro lugar.
 16. **Copa por Equipes e Rei da Praia** ainda não foram usados em evento real; trate como novidade em validação, não como produto consolidado.
 17. **Pessoas reais nas telas.** Desde 13/11/2026 as telas mostram dois perfis reais, com autorização: o **Leandro Silva** é a conta que tira as fotos (canto de todas as telas e "Meu cartão") e o **Vicente Brusadelli** é o cartão do Match, o card de perfil e o primeiro coringa. A ficha de jogador dos dois (foto, categoria, lado, dias) é a real; os torneios, pontos, ranking e a chamada de coringa em que aparecem são de demonstração. Não use as telas para afirmar resultados deles. No Match, o Vicente (PRO) aparece para a conta C só na captura: no app o baralho mostra apenas a mesma categoria.
+
+18. **Day use do fim de semana não é reserva.** Tocar em Manhã, Tarde ou Noite só avisa os outros jogadores de que você vai. Não garante vaga, não reserva quadra e não passa pela arena. Não escreva "reserve seu day use pelo app".
+19. **Day use do fim de semana não tem preço.** O texto do app diz "Preço e reserva são direto com a arena". Valor só aparece no Day Use que a arena assinante cadastra.
+20. **Os períodos vêm do horário do Google.** Se a ficha do Google da arena estiver errada, o período aparece (ou some) errado até o administrador do Smatch corrigir. Não prometa horário de funcionamento.
+21. **Os nomes de quem vai não são públicos.** Todos veem o número; os nomes, só quem também marcou naquela arena. Não use "veja quem vai" sem o "marque que você vai".
+22. **A arena assinante não entra no day use do fim de semana.** Ela aparece só com o day use que cadastra. Isso muda numa versão que **ainda não está no ar** (ver o item 26).
+23. **Jogo aberto não reserva quadra.** Na arena que usa o Smatch, a arena confirma o pedido pelo app. Nas outras (a maioria), quem abre o jogo reserva direto com a arena, e o app não tem como saber se reservou. No texto para o jogador: "arena que usa o Smatch" e "você reserva a quadra"; nunca "arena sem dono".
+24. **Jogo aberto não paga nada pelo app.** O "valor por pessoa" é só informativo.
+25. **Jogo aberto não avisa ninguém de fora.** Não há push, nem aviso para amigos, seguidores da arena ou jogadores da categoria. Quem acha o jogo é quem abre Coringa › Jogos abertos. Também não há botão de compartilhar o jogo.
+26. **Ainda não está no ar (não divulgar):** arena assinante sem day use próprio entrando no day use do fim de semana; o endereço `/day-use` levando para a aba do diretório; busca de arena de outra cidade em "Abrir um jogo"; filtros de Torneios com o nome em cima. Use o link `/arenas/explorar?tipo=dayuse`, não `/day-use`.
+27. **Não há uso real para mostrar.** Até 22/11/2026 nenhuma pessoa tinha marcado "eu vou" no day use do fim de semana, e até 21/11/2026 nenhum jogo aberto real tinha sido criado. Os números das telas de 23/11 ("Manhã · 6", "Falta 1") são de demonstração. Não escreva "a galera já está usando".
+28. **Telas de 23/11/2026.** Arenas e jogadores são fictícios (Arena Demo, Arena Praia Livre, Praia Paulista Arena, Vila Olímpia Beach Sports; os endereços também). A única pessoa real é o **Leandro Silva**, a conta que tira as fotos: aparece no canto das telas e, em `dayuse-fim-de-semana-quem-vai`, na lista "Quem vai". O Vicente não aparece nessas telas.
 
 ## Como este mapa foi feito
 
@@ -823,3 +875,10 @@ cobrança mínima de R$ 5,00, e o teste do Premium é de 7 dias. Os nomes de bot
 (353) foram conferidos um a um contra o texto em português do app. A situação do Plano
 Arena Gestão nas lojas vem do registro do cadastro feito em 08 e 09/11/2026, não do código. Para atualizar o mapa a cada release, releia o
 código das áreas que mudaram e refaça a biblioteca de telas.
+
+**Atualização de 23/11/2026 (Coringa e Day Use):** leitura dos PRs #87 a #154 do repositório do
+app, das telas (`Joker`, `JogoNovo`, `JogoDetalhe`, `ArenaJogos`, `DayUse`, `DayUseDetail`,
+`ArenasDiretorio`, `LugarPublico`) e das migrações 383 a 419, no commit `ba4b0faf`. Os nomes de
+botões vêm do arquivo de textos em português (`packages/shared/i18n/locales/pt/common.json`); a
+única exceção é "Vou nessa! Em qual período?", que está escrito direto na tela. As telas foram
+tiradas na homologação com esse mesmo código. Não foi conferido em produção nem num celular.

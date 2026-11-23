@@ -75,3 +75,26 @@ Capturas da homologação com os mesmos dados de demonstração, para a apresent
 | Arenas | Painel de gestão | [`arenas-painel-de-gestao.png`](2026-11-18/arenas-painel-de-gestao.png) | Painel da arena no Plano Gestão: números do dia/mês e "Precisa de você" (pedido de vaga em turma, pagamento de quadra, chamada pendente). |
 | Aulas | Chamada do professor | [`aulas-chamada-do-professor.png`](2026-11-18/aulas-chamada-do-professor.png) | Chamada da turma "Intermediário noite": cada aluno com Presente, Falta e Avisou. |
 | Aulas | Buscar vaga | [`aulas-buscar-vaga.png`](2026-11-18/aulas-buscar-vaga.png) | Busca de turma do jogador: filtros de nível, dia, período, preço e convênios (Wellhub/TotalPass) e uma turma com vagas livres. |
+
+## Telas de 2026-11-23: Day Use e Jogos abertos (pasta `2026-11-23/`)
+
+Para a divulgação das duas funcionalidades refinadas em 22/11/2026. Capturas da homologação com o código que está em
+produção (commit `ba4b0faf`). **9:16 exato, 1080×1920.** Cada tela tem também a versão em tamanho de iPhone
+(1170×2532), com o final `-iphone`. Arenas, endereços, jogadores, jogos e marcas de "eu vou" são fictícios; a única
+pessoa real é o Leandro Silva (a conta que tira as fotos), no canto de cima e na lista "Quem vai" de
+`dayuse-fim-de-semana-quem-vai`. O que anunciar e o que não prometer: [BRIEFING-DAYUSE-JOGOS-2026-11-23.md](BRIEFING-DAYUSE-JOGOS-2026-11-23.md).
+
+| Área | Tela | Arquivo | O que mostra |
+|---|---|---|---|
+| Day Use | Lista (fim de semana) | [`dayuse-lista.png`](2026-11-23/dayuse-lista.png) | Arenas › Day use: bloco "Day use do fim de semana nas arenas", com sexta à noite, sábado e domingo, os períodos e quantos vão em cada um. |
+| Day Use | Lista (topo) | [`dayuse-lista-topo.png`](2026-11-23/dayuse-lista-topo.png) | A mesma tela do começo: abas Tudo / Day use / Aulas / Aluguel, cidade, "Novo Day Use" e o Day Use de uma arena assinante. |
+| Day Use | Detalhe com confirmados | [`dayuse-detalhe-confirmados.png`](2026-11-23/dayuse-detalhe-confirmados.png) | Day Use de sábado da Arena Demo: "Vou nessa! Em qual período?" e 14 confirmados por categoria, gênero e período, com os nomes. |
+| Day Use | Quem vai (página da arena) | [`dayuse-fim-de-semana-quem-vai.png`](2026-11-23/dayuse-fim-de-semana-quem-vai.png) | Página de uma arena sem plano: períodos do fim de semana com "Manhã · 6" marcado e a lista "Quem vai". |
+| Day Use | Criar (lado da arena) | [`dayuse-criar.png`](2026-11-23/dayuse-criar.png) | Diálogo "Novo Day Use" preenchido: arena, título, cidade, data, início, fim, valor e extras. |
+| Coringa | Criar jogo | [`coringa-criar-jogo.png`](2026-11-23/coringa-criar-jogo.png) | "Abrir um jogo": arena escolhida, dia, hora de início, duração, formato e total de jogadores. |
+| Coringa | Jogos abertos | [`coringa-jogos-abertos.png`](2026-11-23/coringa-jogos-abertos.png) | Abas Abertos / Meus jogos, filtros Categoria, Dia, Arena e Cidade, e um jogo com "Falta 1" e "Entrar na vaga". |
+| Coringa | Jogos abertos (topo) | [`coringa-jogos-abertos-topo.png`](2026-11-23/coringa-jogos-abertos-topo.png) | A mesma tela do começo: as três visões do Coringa e o botão "Abrir um jogo". |
+| Coringa | Entrar no jogo | [`coringa-entrar-no-jogo.png`](2026-11-23/coringa-entrar-no-jogo.png) | Detalhe do jogo: sexta 19:30, "Falta 1", "Confirmado", quem reserva a quadra, "Entrar na vaga" e a observação. |
+| Coringa | Confirmação da arena | [`coringa-confirmacao-arena.png`](2026-11-23/coringa-confirmacao-arena.png) | Lado da arena: "Jogos na minha arena", pedidos em "Aguardando sua resposta" com "Confirmar quadra" e "Recusar". |
+
+Substituem `coringa-jogo-aberto-3-de-4` e `coringa-jogo-aberto-detalhe` de `2026-11-18/` (os filtros e os textos do card mudaram).
