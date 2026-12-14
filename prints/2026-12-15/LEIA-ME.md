@@ -47,6 +47,19 @@ duplas), 9 pagas e 3 pendentes. Arena "Arena Pé na Areia" (São Paulo) no Plano
 - **c2-10** Tela do plano: Plano Arena Gestão R$ 300,00/mês e o que inclui; abaixo, Plano Arena R$ 99,90.
 - **c2-11** Números do mês: aluguel de quadra confirmado (R$), reservas, ocupação, alunos e frequência.
 
+## Ranking ITF (dados reais, públicos)
+
+Estes dois são diferentes dos carrosséis: mostram o **ranking real** que está no app, como veio
+da ITF. Os nomes, países, pontos e torneios são do ranking público da ITF. A lista não tem foto de
+perfil, só bandeira. Ranking **atualizado em 14/12/2026** (data escrita na própria tela).
+
+- **c3-01-ranking-itf-masculino-md** Ranking > ITF > Masculino MD: 3245 jogadores rankeados,
+  atualizado em 14/12/2026. No topo: Mattia Spoto e Nicolas Gianotti empatados em 1º, Andre Baran
+  e Michele Cappelletti em 3º. Destaque verde nas linhas de brasileiros.
+- **c3-02-ranking-itf-feminino-wd** Ranking > ITF > Feminino WD: 2193 jogadoras rankeadas,
+  atualizado em 14/12/2026. No topo: Anastasiia Semeno… (nome cortado na tela) e Elizaveta Kudinova empatadas em 1º,
+  Ninny Valentini e Giulia Gasparri em 3º.
+
 ## O que não existe no app (por isso não tem print)
 
 - **Placar "ao vivo" em torneio do organizador.** Ao vivo só existe nos torneios ITF. No torneio
